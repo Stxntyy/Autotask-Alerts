@@ -1,6 +1,6 @@
 {
-  "versionCode": 43,
-  "versionName": "3.31",
+  "versionCode": 44,
+  "versionName": "3.32",
   "apk": "https://raw.githubusercontent.com/stxntyy/autotask-alerts/main/AutotaskAlerts.apk",
-  "notes": "New Home: count tiles, Needs you, tickets grouped by number. Status: Mute (Personal) and Mute (All, out of office). Teams messages come through in full and only pop up during work hours."
+  "notes": "Teams tab works like the iPhone app: your chats with unread dots, open one to read it, and reply from the phone."
 }
