@@ -1,6 +1,6 @@
 {
-  "versionCode": 44,
-  "versionName": "3.32",
+  "versionCode": 45,
+  "versionName": "3.33",
   "apk": "https://raw.githubusercontent.com/stxntyy/autotask-alerts/main/AutotaskAlerts.apk",
-  "notes": "Teams tab works like the iPhone app: your chats with unread dots, open one to read it, and reply from the phone."
+  "notes": "BRB reminders show how long you've been on BRB (and your back time if the portal set one). A custom lunch set in the portal skips the usual lunch prompt that day."
 }
