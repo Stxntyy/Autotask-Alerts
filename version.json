@@ -1,6 +1,6 @@
 {
-  "versionCode": 45,
-  "versionName": "3.33",
+  "versionCode": 46,
+  "versionName": "3.34",
   "apk": "https://raw.githubusercontent.com/stxntyy/autotask-alerts/main/AutotaskAlerts.apk",
-  "notes": "BRB reminders show how long you've been on BRB (and your back time if the portal set one). A custom lunch set in the portal skips the usual lunch prompt that day."
+  "notes": "New look to match the iPhone app: Home, Teams, Other and Status tabs, a swipeable updates deck and a Tickets shelf. Theme colours with Light, Dark or Auto. SLA warnings only buzz when a ticket has no status or is Assigned."
 }
