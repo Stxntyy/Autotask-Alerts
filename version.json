@@ -1,6 +1,6 @@
 {
-  "versionCode": 46,
-  "versionName": "3.34",
+  "versionCode": 47,
+  "versionName": "3.35",
   "apk": "https://raw.githubusercontent.com/stxntyy/autotask-alerts/main/AutotaskAlerts.apk",
-  "notes": "New look to match the iPhone app: Home, Teams, Other and Status tabs, a swipeable updates deck and a Tickets shelf. Theme colours with Light, Dark or Auto. SLA warnings only buzz when a ticket has no status or is Assigned."
+  "notes": "Teams chats open with a Back bar at the top, bigger initials, and you can swipe a chat left to remove it. Status has no extra descriptions, the home screen says No new alerts, and the bottom bar is roomier."
 }
